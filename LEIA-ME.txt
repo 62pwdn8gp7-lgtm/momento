@@ -1,7 +1,1 @@
-MOMENTO 5.7 - Versao candidata a publicacao
-Um telemovel: modo original.
-Dois telemoveis: abrir no Safari HTTPS, trocar convite e resposta, manter ambos ligados.
-O primeiro telemovel e anfitriao; a sua partida e enviada ao segundo.
-Evitar acoes simultaneas nos dois ecras.
-WebRTC pode falhar em algumas redes; nao ha servidor TURN.
-Testar em dois iPhones antes de substituir a versao publicada.
+MOMENTO sem GLOW: removidos do sorteio 66 desafios e 15 penalizacoes. Restam 272 desafios e 60 penalizacoes. O modo de dois iPhones continua experimental.
